@@ -82,6 +82,10 @@ Here's the Claude Desktop configuration to use the Apple Shortcuts server with a
 ```
 -->
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/recursechat-mcp-server-apple-shortcuts).
+
 ## Usage 🎯
 
 You can ask Claude "list shortcuts" or run a specific shortcut with the shortcut name, for example "get word of the day" or "play a song".
